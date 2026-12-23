@@ -1,0 +1,11 @@
+{
+  "name": "bang-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BANG! card game multiplayer",
+  "scripts": { "start": "node server/server.js", "test": "node tools/test-all.js --fast", "test:tudo": "node tools/test-all.js",
+    "teste": "TEST_MODE=1 node server/server.js", "test:voz": "node tools/voicetest.js && node tools/voz-e2e.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {},
+  "devDependencies": { "@capacitor/cli": "^6.1.2", "@capacitor/core": "^6.1.2", "@capacitor/android": "^6.1.2" }
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "com.amigos.bang",
+  "appName": "BANG!",
+  "webDir": "www",
+  "server": { "androidScheme": "http", "cleartext": true }
+}
